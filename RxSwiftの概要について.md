@@ -14,7 +14,8 @@ aとbの値が変化すればxの値も変化する。
 時間・イベント・非同期の処理の３要素でプログラムを構成する。
 
 <img width="514" alt="2019-03-05 17 24 46" src="https://user-images.githubusercontent.com/28621480/53796205-ff188a80-3f76-11e9-94c5-387ba61e721f.png">
--  [RxSwiftでiOSアプリ開発～リアクティブプログラミングを導入する](https://codezine.jp/article/detail/11000?p=1)より
+
+- [RxSwiftでiOSアプリ開発～リアクティブプログラミングを導入する](https://codezine.jp/article/detail/11000?p=1)より
 
 ### Rxを導入するメリット
 
